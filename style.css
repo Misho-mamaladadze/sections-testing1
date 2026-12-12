@@ -1,0 +1,827 @@
+* {
+    margin: 3px;
+    padding: 5px;
+    box-sizing: border-box;
+    list-style: none;
+    
+}
+
+.navs {
+    justify-content: space-between;
+    display: flex;
+
+}
+
+.logos {
+    height: 40px;
+}
+
+.but1 {
+    height: 35px;
+    background-color: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    width: 100px;
+    cursor: pointer;
+
+
+}
+
+.but2 {
+    cursor: pointer;
+    height: 35px;
+    width: 100px;
+    background-color: white;
+    border-radius: 20px;
+    color: orangered;
+    border-color: orangered;
+    font-weight: bold;
+}
+
+.headstuf {
+    display: flex;
+    cursor: pointer;
+    font-weight: bold;
+    color: gray;
+    transition: 0.2s;
+
+    .a1 {
+        &:hover {
+            transition: 0.2s;
+            transform: translateY(-3px);
+        }
+
+    }
+
+    .a2 {
+        &:hover {
+            transition: 0.2s;
+            transform: translateY(-3px);
+        }
+    }
+
+    .a3 {
+        &:hover {
+            transition: 0.2s;
+            transform: translateY(-3px);
+        }
+    }
+
+    .a4 {
+        &:hover {
+            transition: 0.2s;
+            transform: translateY(-3px);
+        }
+    }
+
+    .a5 {
+        &:hover {
+            transition: 0.2s;
+            transform: translateY(-3px);
+        }
+    }
+
+
+}
+
+
+
+.herosection {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 40px;
+    width: 100%;
+    padding: 90px 5%;
+    gap: 30px;
+    box-shadow: 1px 1px 10px whitesmoke;
+
+
+}
+
+.section1 {
+    margin-top: 10px;
+    font-weight: bold;
+    max-width: 600px;
+}
+
+.as2 {
+    font-size: 48px;
+    line-height: 1.3;
+}
+
+.as1 {
+    color: gray;
+    line-height: 1.3;
+}
+
+
+
+.but4 {
+    position: relative;
+    top: 30px;
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    width: 200px;
+    height: 50px;
+    box-shadow: 0 4px 10px orangered;
+
+    &:hover {
+        transition: 0.2s;
+        transform: translateY(-2px);
+    }
+
+
+
+}
+
+.photos1 {
+    width: 700px;
+    height: 700px;
+}
+
+.bettwensections {
+
+    display: flex;
+    justify-content: center;
+
+    color: gray;
+    background-color: white;
+    box-shadow: 1px 1px 10px whitesmoke;
+
+}
+
+.ol1 {
+    height: 100px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+
+
+
+}
+
+
+
+.ol2 {
+    height: 100px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+
+}
+
+.ol3 {
+    height: 100px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+
+}
+
+.use {
+    position: relative;
+    top: 15px;
+    right: 47px;
+    font-size: 20px;
+}
+
+.use1 {
+    position: relative;
+    top: 15px;
+    right: 47px;
+    font-size: 20px;
+}
+
+.use2 {
+    position: relative;
+    top: 15px;
+    right: 47px;
+    font-size: 20px;
+}
+
+.t1 {
+    width: 50px;
+}
+
+.t2 {
+    width: 50px;
+}
+
+.t3 {
+    width: 50px;
+}
+
+.g1 {
+    font-size: 20px;
+}
+
+.g2 {
+    font-size: 20px;
+}
+
+.g3 {
+    font-size: 20px;
+}
+
+.section2 {
+    display: flex;
+    align-items: center;
+    box-shadow: 1px 1px 10px whitesmoke;
+}
+
+.misho2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.seconedsection {
+    margin: 40px;
+    width: 100%;
+    padding: 90px 5%;
+    background-color: white;
+
+}
+
+.mishka1 {
+    display: flex;
+}
+
+.mishka2 {
+    display: flex;
+}
+
+.mishka3 {
+    display: flex;
+}
+
+.mishka4 {
+    display: flex;
+}
+
+.misho {
+    font-weight: bold;
+    position: relative;
+    left: 350px;
+}
+
+.mishka {
+    color: gray;
+}
+
+.oks {
+    color: gray;
+    max-width: 400px;
+    
+    line-height: 1.4;
+}
+.section3 {
+    
+}
+
+.description {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-weight: bold;
+}
+
+.everythingto {
+    position: relative;
+    justify-content: center;
+    display: flex;
+    gap: 100px;
+    align-items: center;
+}
+
+.freeplan1 {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border: 2px solid  lightgray;
+    font-weight: bold;
+height: 760px;
+width: 330px;
+}
+
+.freeplan2 {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border: 2px solid  lightgray;
+font-weight: bold;
+height: 760px;
+width: 330px;
+}
+
+.freeplan3 {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+border: 2px solid orangered;
+font-weight: bold;
+height: 760px;
+width: 330px;
+
+}
+
+.miso {
+    color:gray;
+}
+
+.alos1 {
+    display: flex;
+}
+
+.alos2 {
+    display: flex;
+}
+
+.alos3 {
+    display: flex;
+}
+
+.alos4 {
+    display: flex;
+}
+
+.alos5 {
+    display: flex;
+}
+
+.lomi1 {
+    display: flex;
+}
+
+.lomi2 {
+    display: flex;
+}
+
+.lomi3 {
+    display: flex;
+}
+
+.lomi4 {
+    display: flex;
+}
+
+.nop1 {
+    display: flex;
+}
+
+.nop2 {
+    display: flex;
+}
+
+.nop3 {
+    display: flex;
+}
+
+.nop4 {
+    display: flex;
+}
+
+.nop5 {
+    display: flex;
+}
+
+.nop6 {
+    display: flex;
+}
+
+.lists1 {
+    color: gray;
+}
+
+.lists2 {
+    color: gray;
+}
+
+.lists3 {
+    color: gray;
+}
+
+.oks1 {
+    max-width: 300px;
+    font-size: 24px;
+    line-height: 1.4;
+}
+
+.fourthsection {
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 1px 1px 10px whitesmoke;
+}
+
+.miso1 {
+  display: flex;
+  flex-direction: column;
+   font-weight: bold;
+   align-items: center;
+}
+
+.miso2 {
+color: gray;
+}
+
+.miso3 {
+    font-size: 24px;
+    max-width: 250px;
+    line-height: 1.4;
+}
+
+.box1 {
+    background-color:  white;
+    width: 400px;
+    height: 250px;
+    border: 2px solid orangered;
+border-radius: 5px;
+}
+
+.box2 {
+    background-color:  white;
+    width: 400px;
+    height: 250px;
+border: 2px solid lightgray;
+border-radius: 5px;
+}
+
+.box3 {
+    background-color:  white;
+    width: 400px;
+    height: 250px;
+border: 2px solid lightgray;
+border-radius: 5px;
+}
+
+.miso6 {
+    display: flex;
+    flex-direction: column ;
+   align-items: center;
+   justify-content: center;
+    
+}
+.everybox {
+    gap: 40px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.photos5 {
+    display: flex;
+    align-items: center;
+    
+}
+
+.warsawe {
+    position: relative;
+    bottom: 25px;
+    color: gray;
+}
+
+.naski2 {
+    font-weight: bold;
+    font-size: 20px;
+    position: relative;
+  bottom: 15px;
+}
+
+.oki {
+    display: flex;
+position: relative;
+left: 210px;
+top: 30px;
+}
+
+.boxis {
+    margin: 30;
+    font-weight: bold;
+    font-size: 17px;
+    position: relative;
+    bottom: 5px;
+}
+
+.naski9 {
+    max-width: 300px;
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.naski0 {
+    max-width: 450px;
+    color: gray;
+}
+
+.firstlayer {
+    display: flex;
+    
+}
+
+.telefoni {
+    position: relative;
+    bottom: 5px;
+    color: gray;
+}
+
+.yuti {
+    display: flex;
+}
+
+.yuti1 {
+    position: relative;
+    bottom: 5px;
+    color: gray;
+}
+
+.boxis {
+    color: gray;
+}
+
+.startisss {
+    position: relative;
+    left: 80px;
+    display: flex;
+}
+
+.star2 {
+    width: 30px;
+    height: 30px;
+}
+
+.yuti5 {
+    color: gray;
+    font-size: 17px;
+}
+
+.yuti6 {
+   position: relative;
+    left: 80px;
+    display: flex;
+}
+
+.yuti7 {
+    width: 30px;
+    height: 30px;
+}
+
+.infoss h5 {
+    font-size: 17px;
+}
+
+.yuti8 {
+    display: flex;
+}
+
+.yutio20 {
+    display: flex;
+    position: relative;
+    left: 80px;
+}
+
+.infoss7 {
+    position: relative;
+    bottom: 5px;
+    color: gray;
+}
+
+.starisss3 {
+    width: 30px;
+    height: 30px;
+}
+
+.controleri {
+    font-size: 17px;
+}
+
+.control2 {
+    color: gray;
+    font-size: 17px;
+}
+
+.arrow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+
+
+
+.allsit {
+  display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+
+
+
+.leftis {
+    transform: scale(1.1);
+    position: relative;
+    bottom: 7px;
+}
+
+.rightis {
+    transform: scale(1);
+}
+
+.nugo {
+    
+font-weight: bold;
+font-size: 23px;
+margin-top: auto;
+}
+
+.buto {
+ width: 177px;
+ height: 45px;
+ border-radius: 50px;
+ border: 2px solid orangered;
+ color: orangered;
+ background-color: white;
+ font-size: 17px;
+ font-weight: bold;
+}
+
+.freeplans {
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    flex-direction: column;
+    height: 100%;
+
+
+
+}
+
+.nugo1 {
+    
+font-weight: bold;
+font-size: 20px;
+margin-top: auto;
+}
+
+.buto1 {
+ width: 177px;
+ height: 45px;
+ border-radius: 50px;
+ border: 2px solid orangered;
+ color: orangered;
+ background-color: white;
+ font-size: 17px;
+ font-weight: bold;
+
+}
+
+
+.freeplans1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%;
+   
+
+
+
+
+}
+
+.nugo2 {
+    
+font-weight: bold;
+font-size: 20px;
+margin-top: auto;
+}
+
+.buto2 {
+ width: 177px;
+ height: 45px;
+ border-radius: 50px;
+ border: 2px solid orangered;
+ color: white;
+ background-color: white;
+ font-size: 17px;
+ font-weight: bold;
+ background-color: orangered;
+ box-shadow: 0 5px 5px orangered;
+
+}
+
+
+.freeplans2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%;
+   
+
+
+
+
+}
+
+
+.bettwensections17 {
+    height: 300px;
+   display: flex;
+   align-items: center;
+    justify-content: space-between;
+    margin: 40px;
+    box-shadow: 1px 1px 10px whitesmoke;
+    padding: 40px;
+}
+
+.subscriptiondescrpition {
+    font-size: 30px;
+    line-height: 1.3;
+    max-width: 300px;
+}
+.butoki {
+    width: 250px;
+    height: 70px;
+    background-color: orangered;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    box-shadow: 1px  1px 10px orangered;
+}
+
+.subscriptions {
+    color: gray;
+}
+
+.fifthsection {
+    box-shadow: 1px 1px 10px whitesmoke ;
+}
+
+.mesengerrr {
+    display: flex;
+}
+
+.footer3 {
+    max-width: 330px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.lastlogo {
+    width: 150px;
+    height: 150px;
+}
+
+.footer {
+    position: relative;
+    left: 1100px;
+    bottom: 230px;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: start;
+  gap: 60px;
+}
+
+.footer-col h4 {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.footer-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-col li {
+  margin-bottom: 16px;
+}
+
+.footer-col a {
+  color: #666;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: #000;
+}
+
+.lastsection {
+   
+}
+
